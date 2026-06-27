@@ -1,11 +1,3 @@
----
-title: Set up
-description: Learn how to set up DadsDNS DNS resolver for enhanced security and privacy. Protect against malware, adult content, fakenews and gambling website with easy configuration. The service uses Technitium server and includes several blocklist. It also uses Cloudflare's Family DNS servers to resolve names. This instruction is primarily adopted from Cloudflare's documentation.
-image: https://developers.cloudflare.com/cf-twitter-card.png
----
-
-[Skip to content](#%5Ftop) 
-
 # Background
 Every time you try to open a website in your browser, your devices use a [DNS server ↗](https://www.cloudflare.com/learning/dns/what-is-dns/) that is usually provided by your Internet service provider (ISP) to translate the website's domain name like [anfscanberra.org.au ↗](https://anfscanberra.org.au) to its IP address like *198.38.93.191* where the website is hosted. By using DadsDNS Server for this translation job, your device will receives *address not found* response for malware, fakenews, adult content and gambling websites.
 
