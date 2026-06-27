@@ -1,10 +1,3 @@
----
-title: Windows
-description: Configure DadsDNS for ANFS Families on Windows.
----
-
-[Skip to content](#%5Ftop) 
-
 # Windows
 
 ## Windows 10
