@@ -7,8 +7,8 @@ DadsDNS is primarily created for Hamro Pathshala and Australia Nepal Friendship 
 - https://nsfw.oisd.nl/domainswild2
 - [Hagezi](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro.plus-onlydomains.txt)
 - [Shreshta's newly registered domain list](https://shreshtait.com/newly-registered-domains/nrd-1w)
-- [Zetasquare's allow list placeholder] (https://raw.githubusercontent.com/zetasquareau/dadsdnslists/refs/heads/main/allowlist)
-- [Zetasquare's block list placeholder] (https://raw.githubusercontent.com/zetasquareau/dadsdnslists/refs/heads/main/blocklist)
+- [Zetasquare's allow list placeholder](https://raw.githubusercontent.com/zetasquareau/dadsdnslists/refs/heads/main/allowlist)
+- [Zetasquare's block list placeholder](https://raw.githubusercontent.com/zetasquareau/dadsdnslists/refs/heads/main/blocklist)
 
 This list may be extended to include additional lists in future. 
 
