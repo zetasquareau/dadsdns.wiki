@@ -1,7 +1,7 @@
 # Background
 Every time you try to open a website in your browser, your device uses a [DNS server ↗](https://www.cloudflare.com/learning/dns/what-is-dns/) that is usually provided by your Internet service provider (ISP) to translate the website's domain name, like [anfscanberra.org.au ↗](https://anfscanberra.org.au), to its IP address, like *198.38.93.191*, where the website is hosted. By using DadsDNS Server for this translation job, your device will receive *address not found* response for malware, fake news, adult content and gambling websites, making internet browsing for you and your family a little safer.
 
-DadsDNS is primarily created for Hamro Pathshala and Australia Nepal Friendship Society (ANFS) member families to reduce exposure to certain types of websites. It uses the *Technitium* open-source DNS server software to provide DNS service. It uses the following blocklists, developed and maintained by dedicated individuals who like to keep the internet cleaner:
+DadsDNS is primarily created for Hamro Pathshala and Australia Nepal Friendship Society (ANFS) member families to reduce exposure to certain types of websites. It uses the [Technitium](https://technitium.com/dns/) open-source DNS server software to provide DNS resolution service. It uses the following blocklists, developed and maintained by dedicated individuals who like to keep the internet cleaner:
 - [Steven Black's fakenews, gambling and porn website list] (https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling-porn/hosts)
 - https://big.oisd.nl/domainswild2
 - https://nsfw.oisd.nl/domainswild2
@@ -12,7 +12,7 @@ DadsDNS is primarily created for Hamro Pathshala and Australia Nepal Friendship 
 
 This list may be extended to include additional lists in future. 
 
-DadsDNS currently forwards all DNS queries to [Cloudflare's Family DNS server ↗](https://one.one.one.one/family), which further blocks malware and adult-content websites. DadsDNS is hosted in [AWS ↗](https://aws.amazon.com/) by ZetaSquare Australia. The cost of this hosting service is funded by Australia Nepal Friendship Society (ANFS) through various sponsorships, including an Australian Government's Cybersecurity Grant. This service has been provisioned for ANFS members only. ZetaSquare Australia, ANFS and sponsors are not liable for any harm caused by unauthorised use of this service.
+DadsDNS currently forwards all DNS queries to [Cloudflare's Family DNS server ↗](https://one.one.one.one/family), which further blocks malware and adult-content websites. DadsDNS is hosted in [AWS ↗](https://aws.amazon.com/) by ZetaSquare Australia. The cost of this hosting service is funded by Australia Nepal Friendship Society (ANFS) through various sponsorships and grants. This service has been provisioned for ANFS members only. ZetaSquare Australia, ANFS and sponsors are not liable for any harm caused by unauthorised use of this service.
 
 # Set up
 By default, your devices use a [DNS server ↗](https://www.cloudflare.com/learning/dns/what-is-dns/) provided by your Internet service provider (ISP), which may also sell additional family protection services. If you like, you can change this to use DadsDNS for Families instead. It uses [Cloudflare's Free Family DNS Service](https://one.one.one.one/family) and blocks additional websites to help you protect your family.
